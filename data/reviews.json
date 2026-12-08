@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T13:13:18.556Z",
- "count": 473,
+ "generatedAt": "2026-12-08T14:09:01.849Z",
+ "count": 474,
  "items": [
   {
    "title": "葬送のフリーレン",
@@ -4259,6 +4259,15 @@
    "year": 2026,
    "recent": true,
    "order": 473
+  },
+  {
+   "title": "あまえないでよっ!!",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx591-mXQD7F0lzkcN.png",
+   "rating": 4,
+   "review": "",
+   "year": 2005,
+   "recent": true,
+   "order": 474
   }
  ]
 }
