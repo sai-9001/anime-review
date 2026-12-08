@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T14:11:44.965Z",
- "count": 476,
+ "generatedAt": "2026-12-08T14:12:11.441Z",
+ "count": 477,
  "items": [
   {
    "title": "葬送のフリーレン",
@@ -4286,6 +4286,15 @@
    "year": 2002,
    "recent": true,
    "order": 476
+  },
+  {
+   "title": "藍より青し～縁～",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx394-tTgubslGwS5O.jpg",
+   "rating": 3,
+   "review": "",
+   "year": 2003,
+   "recent": true,
+   "order": 477
   }
  ]
 }
