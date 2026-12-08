@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T14:12:11.441Z",
- "count": 477,
+ "generatedAt": "2026-12-08T14:21:20.532Z",
+ "count": 478,
  "items": [
   {
    "title": "葬送のフリーレン",
@@ -4295,6 +4295,15 @@
    "year": 2003,
    "recent": true,
    "order": 477
+  },
+  {
+   "title": "政宗くんのリベンジ",
+   "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx21857-haPDVD7DKDpg.jpg",
+   "rating": 3,
+   "review": "",
+   "year": 2017,
+   "recent": true,
+   "order": 478
   }
  ]
 }
